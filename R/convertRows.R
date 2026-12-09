@@ -34,10 +34,19 @@ convertAlnRows <- function(rows, type)
                                                 each=nseq)), sep="")),
                       names=head(ids, nseq))
 
-    type <- switch(type, dna="DNA", rna="RNA", protein="AA")
-
-    out <- new(paste0("Msa", type, "MultipleAlignment"),
-               unmasked=do.call(paste0(type, "StringSet"), list(chrs)),
+    if (type == "dna") {
+        alignment_class <- "MsaDNAMultipleAlignment"
+        unmasked <- DNAStringSet(chrs)
+    } else if (type == "rna") {
+        alignment_class <- "MsaRNAMultipleAlignment"
+        unmasked <- RNAStringSet(chrs)
+    } else if (type == "protein") {
+        alignment_class <- "MsaAAMultipleAlignment"
+        unmasked <- AAStringSet(chrs)
+    }
+    
+    out <- new(alignment_class,
+               unmasked=unmasked,
                rowmask=as(IRanges(), "NormalIRanges"),
                colmask=as(IRanges(), "NormalIRanges"),
                version=version)
