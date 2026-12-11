@@ -1,8 +1,8 @@
 Package: msa
 Type: Package
 Title: Multiple Sequence Alignment
-Version: 1.47.0
-Date: 2026-11-10
+Version: 1.47.1
+Date: 2026-12-10
 Authors@R: c(person(given = "Enrico",
                     family = "Bonatesta",
 		    role = c("aut")),

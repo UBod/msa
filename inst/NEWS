@@ -7,6 +7,10 @@ It only mentions versions in which actual changes have been made
 within the Bioconductor release cycle without any actual change
 of code or documentation).
 
+Version 1.47.1:
+- updated NAMESPACE (pull request by GitHub user MichaelChirico)
+- updated convertRows() (pull request by GitHub user MichaelChirico)
+
 Version 1.45.6:
 - correction of Imports in DESCRIPTION
 - updated texshade.sty to newest version (1.29)

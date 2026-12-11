@@ -6,7 +6,7 @@ rm -rf src/*.a
 rm -rf src/*.o
 rm -rf src/*.rds
 
-## gc-8.2.2
+## gc-8.2.8
 rm -rf src/gc-8.2.8/.deps
 rm -rf src/gc-8.2.8/.libs
 rm -rf src/gc-8.2.8/*.o
@@ -17,6 +17,7 @@ rm -rf src/gc-8.2.8/bdw-gc.pc
 rm -rf src/gc-8.2.8/config.log
 rm -rf src/gc-8.2.8/config.status
 rm -rf src/gc-8.2.8/cord/.deps
+rm -rf src/gc-8.2.8/cord/tests/.deps
 rm -rf src/gc-8.2.8/cord/.libs
 rm -rf src/gc-8.2.8/cord/*.o
 rm -rf src/gc-8.2.8/cord/*.lo
@@ -44,6 +45,7 @@ rm -rf src/gc-8.2.8/libatomic_ops/tests/.deps
 rm -rf src/gc-8.2.8/libatomic_ops/tests/Makefile
 rm -rf src/gc-8.2.8/libtool
 rm -rf src/gc-8.2.8/tests/.deps
+rm -rf src/gc-8.2.8/extra/.deps
 rm -rf src/gc-8.2.8/cord/.dirstamp
 rm -rf src/gc-8.2.8/m4/lt~obsolete.m4
 
